@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Om Pawar - Full Stack Web Developer. Explore my skills, projects, and professional experience.">
+    <meta name="author" content="Om Pawar">
+
+    <title>Om Pawar | Web Developer</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">OM<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle"
+                    aria-label="Toggle navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <p class="eyebrow">HELLO, I'M</p>
+
+                <h1>Om Pawar</h1>
+
+                <h2>Full Stack Web Developer</h2>
+
+                <p class="hero-description">
+                    I build modern, responsive and user-friendly
+                    web experiences using modern web technologies.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        View Projects
+                    </a>
+
+                    <a href="#contact" class="btn btn-outline">
+                        Contact Me
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <p class="section-label">GET TO KNOW ME</p>
+                <h2 class="section-title">About Me</h2>
+
+                <div class="about-content">
+                    <p>
+                        I'm a passionate web developer interested in
+                        building functional, accessible and visually
+                        appealing web applications.
+
+                        I enjoy learning new technologies, solving
+                        problems and turning ideas into real products.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <p class="section-label">WHAT I WORK WITH</p>
+                <h2 class="section-title">My Skills</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-card">HTML5</div>
+                    <div class="skill-card">CSS3</div>
+                    <div class="skill-card">JavaScript</div>
+                    <div class="skill-card">React.js</div>
+                    <div class="skill-card">Next.js</div>
+                    <div class="skill-card">Node.js</div>
+                    <div class="skill-card">TypeScript</div>
+                    <div class="skill-card">Git & GitHub</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <p class="section-label">MY RECENT WORK</p>
+                <h2 class="section-title">Featured Projects</h2>
+
+                <div class="projects-grid">
+
+                    <article class="project-card">
+                        <h3>STRYKADE</h3>
+                        <p>
+                            A modern digital agency website focused
+                            on professional web experiences.
+                        </p>
+                        <a href="https://strykade.vercel.app/" target="_blank" rel="noopener noreferrer">View Project →</a>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>Paycheck Calculator</h3>
+                        <p>
+                            A web application for calculating income,
+                            taxes and estimated take-home pay.
+                        </p>
+                        <a href="https://payframe-nine.vercel.app/" target="_blank" rel="noopener noreferrer">View Project →</a>
+                    </article>
+
+                    <article class="project-card">
+                        <h3>M440i</h3>
+                        <p>
+                            A web project showcasing automotive
+                            design and development.
+                        </p>
+                        <a href="https://bmw-m440i-experience.vercel.app" target="_blank" rel="noopener noreferrer">View Project →</a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Section -->
+        <section id="resume" class="section">
+            <div class="container">
+                <p class="section-label">MY BACKGROUND</p>
+                <h2 class="section-title">My Resume</h2>
+
+                <p>
+                    Interested in my qualifications and technical
+                    background? Download my resume.
+                </p>
+
+                <a href="assets/documents/Om_Pawar_Resume.pdf.pdf"
+                   class="btn btn-primary"
+                   download>
+                    Download Resume
+                </a>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <p class="section-label">LET'S CONNECT</p>
+                <h2 class="section-title">Get In Touch</h2>
+
+                <form action="https://formsubmit.co/pawarom73@gmail.com"
+                      method="POST"
+                      class="contact-form">
+                    <input type="text" name="name"
+                           placeholder="Your Name" required>
+
+                    <input type="email" name="email"
+                           placeholder="Your Email" required>
+
+                    <textarea name="message"
+                              placeholder="Your Message"
+                              rows="5" required></textarea>
+
+                    <input type="hidden" name="_subject"
+                           value="New Portfolio Contact Message">
+
+                    <button type="submit" class="btn btn-primary">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© <span id="year"></span> Om Pawar. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
